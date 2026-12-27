@@ -37,7 +37,8 @@ Gallic-Naval-Combined-Fleet/
 ├── media/
 │   ├── characters/
 │   ├── misc/
-│   └── psd/
+│   ├── psd/
+│   └── uniforms/
 ├── misc/
 └── COMMIT_CONVENTIONS.md
 ```
